@@ -1,0 +1,6 @@
+Symlinking /home/ubuntu/docking_ws/devel/lib/libmav_visualization.so
+Symlinking /home/ubuntu/docking_ws/devel/lib/pkgconfig/mav_visualization.pc
+Symlinking /home/ubuntu/docking_ws/devel/lib/mav_visualization/leica_publisher
+Symlinking /home/ubuntu/docking_ws/devel/lib/mav_visualization/hexacopter_publisher
+Symlinking /home/ubuntu/docking_ws/devel/share/mav_visualization/cmake/mav_visualizationConfig.cmake
+Symlinking /home/ubuntu/docking_ws/devel/share/mav_visualization/cmake/mav_visualizationConfig-version.cmake

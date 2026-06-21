@@ -1,0 +1,8 @@
+prefix=/home/ubuntu/px4_ws/install
+
+Name: my_vicon
+Description: Description of my_vicon
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

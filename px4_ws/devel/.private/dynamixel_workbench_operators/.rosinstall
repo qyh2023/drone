@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/ubuntu/px4_ws/devel/.private/dynamixel_workbench_operators/setup.sh

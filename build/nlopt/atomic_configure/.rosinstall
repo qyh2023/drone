@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/ubuntu/docking_ws/devel/.private/nlopt/setup.sh

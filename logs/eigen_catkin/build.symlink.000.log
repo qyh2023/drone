@@ -1,0 +1,4 @@
+Symlinking /home/ubuntu/docking_ws/devel/lib/pkgconfig/eigen_catkin.pc
+Symlinking /home/ubuntu/docking_ws/devel/share/eigen_catkin/cmake/eigen-extras.cmake
+Symlinking /home/ubuntu/docking_ws/devel/share/eigen_catkin/cmake/eigen_catkinConfig-version.cmake
+Symlinking /home/ubuntu/docking_ws/devel/share/eigen_catkin/cmake/eigen_catkinConfig.cmake

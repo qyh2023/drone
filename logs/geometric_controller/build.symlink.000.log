@@ -1,0 +1,12 @@
+Symlinking /home/ubuntu/docking_ws/devel/include/geometric_controller/GeometricControllerConfig.h
+Symlinking /home/ubuntu/docking_ws/devel/lib/libgeometric_controller.so
+Symlinking /home/ubuntu/docking_ws/devel/lib/pkgconfig/geometric_controller.pc
+Symlinking /home/ubuntu/docking_ws/devel/lib/python3/dist-packages/geometric_controller/__init__.py
+Symlinking /home/ubuntu/docking_ws/devel/lib/python3/dist-packages/geometric_controller/cfg/GeometricControllerConfig.py
+Symlinking /home/ubuntu/docking_ws/devel/lib/python3/dist-packages/geometric_controller/cfg/__init__.py
+Symlinking /home/ubuntu/docking_ws/devel/lib/geometric_controller/geometric_controller_node
+Symlinking /home/ubuntu/docking_ws/devel/share/geometric_controller/cmake/geometric_controllerConfig-version.cmake
+Symlinking /home/ubuntu/docking_ws/devel/share/geometric_controller/cmake/geometric_controllerConfig.cmake
+Symlinking /home/ubuntu/docking_ws/devel/share/geometric_controller/docs/GeometricControllerConfig-usage.dox
+Symlinking /home/ubuntu/docking_ws/devel/share/geometric_controller/docs/GeometricControllerConfig.dox
+Symlinking /home/ubuntu/docking_ws/devel/share/geometric_controller/docs/GeometricControllerConfig.wikidoc

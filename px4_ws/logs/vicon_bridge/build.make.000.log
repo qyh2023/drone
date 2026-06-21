@@ -1,0 +1,46 @@
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target _vicon_bridge_generate_messages_check_deps_viconGrabPose
+[  0%] Built target _vicon_bridge_generate_messages_check_deps_Marker
+[  0%] Built target _vicon_bridge_generate_messages_check_deps_Markers
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target _vicon_bridge_generate_messages_check_deps_TfDistortInfo
+[  0%] Built target _vicon_bridge_generate_messages_check_deps_viconCalibrateSegment
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  1%] Built target vicon_bridge_gencfg
+[ 14%] Built target vicon_bridge_generate_messages_py
+[ 22%] Built target vicon_bridge_generate_messages_cpp
+[ 33%] Built target vicon_bridge_generate_messages_eus
+[ 42%] Built target vicon_bridge_generate_messages_lisp
+[ 43%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDKCore/CoreClient.cpp.o[0m
+[ 43%] Built target vicon_bridge_gencpp
+[ 49%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDKCore/CoreClientTimingLog.cpp.o[0m
+[ 54%] Built target vicon_bridge_generate_messages_nodejs
+[ 56%] [32mBuilding CXX object CMakeFiles/calibrate.dir/src/calibrate_segment.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/tf_distort.dir/src/tf_distort.cpp.o[0m
+[ 59%] [32m[1mLinking CXX executable /home/ubuntu/px4_ws/devel/.private/vicon_bridge/lib/vicon_bridge/calibrate[0m
+[ 59%] Built target calibrate
+[ 61%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDKCore/RetimerUtils.cpp.o[0m
+[ 63%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDKCore/RetimingClient.cpp.o[0m
+[ 64%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDKCore/RetimingCore.cpp.o[0m
+[ 66%] [32m[1mLinking CXX executable /home/ubuntu/px4_ws/devel/.private/vicon_bridge/lib/vicon_bridge/tf_distort[0m
+[ 66%] Built target tf_distort
+[ 66%] Built target vicon_bridge_generate_messages
+[ 68%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDKCore/SegmentPoseReader.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDKCore/WirelessConfiguration.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDKCoreUtils/AxisMapping.cpp.o[0m
+[ 73%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDKCoreUtils/ClientUtils.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDK_C/CClient.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDK_C/CRetimingClient.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDK_CPP/DataStreamClient.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/DataStream/ViconDataStreamSDK_CPP/DataStreamRetimingClient.cpp.o[0m
+[ 82%] [32mBuilding CXX object CMakeFiles/vicon_sdk.dir/vicon_sdk/StreamCommon/CGStreamAsyncReaderWriter.cpp.o[0m
+[ 84%] [32m[1mLinking CXX shared library /home/ubuntu/px4_ws/devel/.private/vicon_bridge/lib/libvicon_sdk.so[0m
+[ 92%] Built target vicon_sdk
+[ 96%] [32mBuilding CXX object CMakeFiles/testclient.dir/src/ViconDataStreamSDK_CPPTest.cpp.o[0m
+[ 96%] [32mBuilding CXX object CMakeFiles/vicon_bridge.dir/src/vicon_bridge.cpp.o[0m
+[ 98%] [32m[1mLinking CXX executable /home/ubuntu/px4_ws/devel/.private/vicon_bridge/lib/vicon_bridge/testclient[0m
+[ 98%] Built target testclient
+[100%] [32m[1mLinking CXX executable /home/ubuntu/px4_ws/devel/.private/vicon_bridge/lib/vicon_bridge/vicon_bridge[0m
+[100%] Built target vicon_bridge

@@ -1,0 +1,13 @@
+Cloning into 'yaml_cpp_src'...
+fatal: unable to access 'https://github.com/jbeder/yaml-cpp/': Failed to connect to github.com port 443: Connection timed out
+Cloning into 'yaml_cpp_src'...
+fatal: unable to access 'https://github.com/jbeder/yaml-cpp/': Failed to connect to github.com port 443: Connection timed out
+Cloning into 'yaml_cpp_src'...
+fatal: unable to access 'https://github.com/jbeder/yaml-cpp/': Failed to connect to github.com port 443: Connection timed out
+[31mCMake Error at /home/ubuntu/docking_ws/build/yaml_cpp_catkin/yaml_cpp_src-prefix/tmp/yaml_cpp_src-gitclone.cmake:39 (message):
+  Failed to clone repository: 'https://github.com/jbeder/yaml-cpp'
+
+[0m
+make[2]: *** [CMakeFiles/yaml_cpp_src.dir/build.make:98: yaml_cpp_src-prefix/src/yaml_cpp_src-stamp/yaml_cpp_src-download] Error 1
+make[1]: *** [CMakeFiles/Makefile2:322: CMakeFiles/yaml_cpp_src.dir/all] Error 2
+make: *** [Makefile:146: all] Error 2

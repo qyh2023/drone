@@ -1,0 +1,15 @@
+(cl:defpackage uav_motion-srv
+  (:use )
+  (:export
+   "GENERATEPATH"
+   "<GENERATEPATH-REQUEST>"
+   "GENERATEPATH-REQUEST"
+   "<GENERATEPATH-RESPONSE>"
+   "GENERATEPATH-RESPONSE"
+   "RELEASE"
+   "<RELEASE-REQUEST>"
+   "RELEASE-REQUEST"
+   "<RELEASE-RESPONSE>"
+   "RELEASE-RESPONSE"
+  ))
+

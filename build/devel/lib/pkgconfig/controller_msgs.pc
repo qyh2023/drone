@@ -1,0 +1,8 @@
+prefix=/home/ubuntu/docking_ws/build/devel
+
+Name: controller_msgs
+Description: Description of controller_msgs
+Version: 0.0.1
+Cflags: -I/home/ubuntu/docking_ws/build/devel/include -I/home/ubuntu/docking_ws/src/mavros_controllers/controller_msgs/include
+Libs: -L${prefix}/lib 
+Requires: geometry_msgs sensor_msgs message_runtime std_msgs

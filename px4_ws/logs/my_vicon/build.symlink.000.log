@@ -1,0 +1,5 @@
+Symlinking /home/ubuntu/px4_ws/devel/lib/pkgconfig/my_vicon.pc
+Symlinking /home/ubuntu/px4_ws/devel/lib/my_vicon/node_test
+Symlinking /home/ubuntu/px4_ws/devel/lib/my_vicon/my_vicon_node
+Symlinking /home/ubuntu/px4_ws/devel/share/my_vicon/cmake/my_viconConfig.cmake
+Symlinking /home/ubuntu/px4_ws/devel/share/my_vicon/cmake/my_viconConfig-version.cmake

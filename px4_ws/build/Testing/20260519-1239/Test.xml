@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20260519-1239-Experimental"
+	Name="raspberrypi"
+	Generator="ctest-3.28.6"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="9.4.0"
+	OSName="Linux"
+	Hostname="raspberrypi"
+	OSRelease="5.4.0-1069-raspi"
+	OSVersion="#79-Ubuntu SMP PREEMPT Thu Aug 18 18:15:22 UTC 2022"
+	OSPlatform="aarch64"
+	Is64Bits="1"
+	VendorString=""
+	VendorID="Unknown Manufacturer"
+	FamilyID="8"
+	ModelID="0"
+	ProcessorCacheSize="0"
+	NumberOfLogicalCPU="4"
+	NumberOfPhysicalCPU="1"
+	TotalVirtualMemory="0"
+	TotalPhysicalMemory="7811"
+	LogicalProcessorsPerPhysical="4"
+	ProcessorClockFrequency="0"
+	>
+	<Testing>
+		<StartDateTime>May 19 20:35 CST</StartDateTime>
+		<StartTestTime>1779194111</StartTestTime>
+		<TestList/>
+		<EndDateTime>May 19 20:35 CST</EndDateTime>
+		<EndTestTime>1779194111</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

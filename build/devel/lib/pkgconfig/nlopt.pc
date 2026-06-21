@@ -1,0 +1,8 @@
+prefix=/home/ubuntu/docking_ws/build/devel
+
+Name: nlopt
+Description: Description of nlopt
+Version: 2.4.1
+Cflags: -I/home/ubuntu/docking_ws/build/devel/include
+Libs: -L${prefix}/lib -lnlopt_wrap
+Requires: 

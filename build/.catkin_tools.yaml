@@ -1,0 +1,6 @@
+devel_space: /home/ubuntu/docking_ws/devel
+install: false
+install_space: /home/ubuntu/docking_ws/install
+profile: default
+source_space: /home/ubuntu/docking_ws/src
+workspace: /home/ubuntu/docking_ws

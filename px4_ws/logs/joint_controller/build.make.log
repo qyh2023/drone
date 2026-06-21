@@ -1,0 +1,5 @@
+[ 33%] Built target joint_position_control
+[ 66%] Built target impedance_control
+[ 83%] [32mBuilding CXX object CMakeFiles/publish_joint_angle.dir/src/publish_joint_angle.cpp.o[0m
+[100%] [32m[1mLinking CXX executable /home/ubuntu/px4_ws/devel/.private/joint_controller/lib/joint_controller/publish_joint_angle[0m
+[100%] Built target publish_joint_angle

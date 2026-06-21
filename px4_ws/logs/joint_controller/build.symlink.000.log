@@ -1,0 +1,6 @@
+Symlinking /home/ubuntu/px4_ws/devel/lib/pkgconfig/joint_controller.pc
+Symlinking /home/ubuntu/px4_ws/devel/lib/joint_controller/publish_joint_angle
+Symlinking /home/ubuntu/px4_ws/devel/lib/joint_controller/impedance_control
+Symlinking /home/ubuntu/px4_ws/devel/lib/joint_controller/joint_position_control
+Symlinking /home/ubuntu/px4_ws/devel/share/joint_controller/cmake/joint_controllerConfig.cmake
+Symlinking /home/ubuntu/px4_ws/devel/share/joint_controller/cmake/joint_controllerConfig-version.cmake

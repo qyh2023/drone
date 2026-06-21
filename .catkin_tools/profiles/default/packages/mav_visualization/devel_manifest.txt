@@ -1,0 +1,8 @@
+mav_trajectory_generation/mav_visualization
+/home/ubuntu/docking_ws/devel/.private/mav_visualization/cmake.lock /home/ubuntu/docking_ws/devel/./cmake.lock
+/home/ubuntu/docking_ws/devel/.private/mav_visualization/lib/libmav_visualization.so /home/ubuntu/docking_ws/devel/lib/libmav_visualization.so
+/home/ubuntu/docking_ws/devel/.private/mav_visualization/lib/pkgconfig/mav_visualization.pc /home/ubuntu/docking_ws/devel/lib/pkgconfig/mav_visualization.pc
+/home/ubuntu/docking_ws/devel/.private/mav_visualization/lib/mav_visualization/leica_publisher /home/ubuntu/docking_ws/devel/lib/mav_visualization/leica_publisher
+/home/ubuntu/docking_ws/devel/.private/mav_visualization/lib/mav_visualization/hexacopter_publisher /home/ubuntu/docking_ws/devel/lib/mav_visualization/hexacopter_publisher
+/home/ubuntu/docking_ws/devel/.private/mav_visualization/share/mav_visualization/cmake/mav_visualizationConfig.cmake /home/ubuntu/docking_ws/devel/share/mav_visualization/cmake/mav_visualizationConfig.cmake
+/home/ubuntu/docking_ws/devel/.private/mav_visualization/share/mav_visualization/cmake/mav_visualizationConfig-version.cmake /home/ubuntu/docking_ws/devel/share/mav_visualization/cmake/mav_visualizationConfig-version.cmake

@@ -1,0 +1,13 @@
+#!/usr/bin/env sh
+# generated from catkin/python/catkin/environment_cache.py
+
+# based on a snapshot of the environment before and after calling the setup script
+# it emulates the modifications of the setup script without recurring computations
+
+# new environment variables
+
+# modified environment variables
+export CMAKE_PREFIX_PATH="/home/ubuntu/docking_ws/devel/.private/uav_motion:$CMAKE_PREFIX_PATH"
+export PWD='/home/ubuntu/docking_ws/build/uav_motion'
+export ROSLISP_PACKAGE_DIRECTORIES="/home/ubuntu/docking_ws/devel/.private/uav_motion/share/common-lisp:$ROSLISP_PACKAGE_DIRECTORIES"
+export ROS_PACKAGE_PATH="/home/ubuntu/docking_ws/src/uav_motion:$ROS_PACKAGE_PATH"

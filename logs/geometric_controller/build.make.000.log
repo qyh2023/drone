@@ -1,0 +1,104 @@
+[ 12%] [34m[1mGenerating dynamic reconfigure files from cfg/GeometricController.cfg: /home/ubuntu/docking_ws/devel/.private/geometric_controller/include/geometric_controller/GeometricControllerConfig.h /home/ubuntu/docking_ws/devel/.private/geometric_controller/lib/python3/dist-packages/geometric_controller/cfg/GeometricControllerConfig.py[0m
+Generating reconfiguration files for GeometricController in geometric_controller
+Wrote header file in /home/ubuntu/docking_ws/devel/.private/geometric_controller/include/geometric_controller/GeometricControllerConfig.h
+[ 12%] Built target geometric_controller_gencfg
+[ 12%] Built target roscpp_generate_messages_cpp
+[ 12%] Built target roscpp_generate_messages_eus
+[ 12%] Built target roscpp_generate_messages_lisp
+[ 12%] Built target roscpp_generate_messages_nodejs
+[ 12%] Built target roscpp_generate_messages_py
+[ 12%] Built target rosgraph_msgs_generate_messages_cpp
+[ 12%] Built target rosgraph_msgs_generate_messages_eus
+[ 12%] Built target rosgraph_msgs_generate_messages_lisp
+[ 12%] Built target rosgraph_msgs_generate_messages_nodejs
+[ 12%] Built target rosgraph_msgs_generate_messages_py
+[ 12%] Built target std_msgs_generate_messages_cpp
+[ 12%] Built target std_msgs_generate_messages_eus
+[ 12%] Built target std_msgs_generate_messages_lisp
+[ 12%] Built target std_msgs_generate_messages_nodejs
+[ 12%] Built target std_msgs_generate_messages_py
+[ 12%] Built target dynamic_reconfigure_generate_messages_cpp
+[ 12%] Built target dynamic_reconfigure_generate_messages_eus
+[ 12%] Built target dynamic_reconfigure_generate_messages_lisp
+[ 12%] Built target dynamic_reconfigure_generate_messages_nodejs
+[ 12%] Built target dynamic_reconfigure_generate_messages_py
+[ 12%] Built target dynamic_reconfigure_gencfg
+[ 12%] Built target tf_generate_messages_cpp
+[ 12%] Built target tf_generate_messages_eus
+[ 12%] Built target tf_generate_messages_lisp
+[ 12%] Built target tf_generate_messages_nodejs
+[ 12%] Built target tf_generate_messages_py
+[ 12%] Built target geometry_msgs_generate_messages_cpp
+[ 12%] Built target geometry_msgs_generate_messages_eus
+[ 12%] Built target geometry_msgs_generate_messages_lisp
+[ 12%] Built target geometry_msgs_generate_messages_nodejs
+[ 12%] Built target geometry_msgs_generate_messages_py
+[ 12%] Built target sensor_msgs_generate_messages_cpp
+[ 12%] Built target sensor_msgs_generate_messages_eus
+[ 12%] Built target sensor_msgs_generate_messages_lisp
+[ 12%] Built target sensor_msgs_generate_messages_nodejs
+[ 12%] Built target sensor_msgs_generate_messages_py
+[ 12%] Built target actionlib_generate_messages_cpp
+[ 12%] Built target actionlib_generate_messages_eus
+[ 12%] Built target actionlib_generate_messages_lisp
+[ 12%] Built target actionlib_generate_messages_nodejs
+[ 12%] Built target actionlib_generate_messages_py
+[ 12%] Built target actionlib_msgs_generate_messages_cpp
+[ 12%] Built target actionlib_msgs_generate_messages_eus
+[ 12%] Built target actionlib_msgs_generate_messages_lisp
+[ 12%] Built target actionlib_msgs_generate_messages_nodejs
+[ 12%] Built target actionlib_msgs_generate_messages_py
+[ 12%] Built target tf2_msgs_generate_messages_cpp
+[ 12%] Built target tf2_msgs_generate_messages_eus
+[ 12%] Built target tf2_msgs_generate_messages_lisp
+[ 12%] Built target tf2_msgs_generate_messages_nodejs
+[ 12%] Built target tf2_msgs_generate_messages_py
+[ 12%] Built target diagnostic_msgs_generate_messages_cpp
+[ 12%] Built target diagnostic_msgs_generate_messages_eus
+[ 12%] Built target diagnostic_msgs_generate_messages_lisp
+[ 12%] Built target diagnostic_msgs_generate_messages_nodejs
+[ 12%] Built target diagnostic_msgs_generate_messages_py
+[ 12%] Built target geographic_msgs_generate_messages_cpp
+[ 12%] Built target geographic_msgs_generate_messages_eus
+[ 12%] Built target geographic_msgs_generate_messages_lisp
+[ 12%] Built target geographic_msgs_generate_messages_nodejs
+[ 12%] Built target geographic_msgs_generate_messages_py
+[ 12%] Built target uuid_msgs_generate_messages_cpp
+[ 12%] Built target uuid_msgs_generate_messages_eus
+[ 12%] Built target uuid_msgs_generate_messages_lisp
+[ 12%] Built target uuid_msgs_generate_messages_nodejs
+[ 12%] Built target uuid_msgs_generate_messages_py
+[ 12%] Built target mavros_msgs_generate_messages_cpp
+[ 12%] Built target mavros_msgs_generate_messages_eus
+[ 12%] Built target mavros_msgs_generate_messages_lisp
+[ 12%] Built target mavros_msgs_generate_messages_nodejs
+[ 12%] Built target mavros_msgs_generate_messages_py
+[ 12%] Built target nav_msgs_generate_messages_cpp
+[ 12%] Built target nav_msgs_generate_messages_eus
+[ 12%] Built target nav_msgs_generate_messages_lisp
+[ 12%] Built target nav_msgs_generate_messages_nodejs
+[ 12%] Built target nav_msgs_generate_messages_py
+[ 12%] Built target trajectory_msgs_generate_messages_cpp
+[ 12%] Built target trajectory_msgs_generate_messages_eus
+[ 12%] Built target trajectory_msgs_generate_messages_lisp
+[ 12%] Built target trajectory_msgs_generate_messages_nodejs
+[ 12%] Built target trajectory_msgs_generate_messages_py
+[ 12%] Built target visualization_msgs_generate_messages_cpp
+[ 12%] Built target visualization_msgs_generate_messages_eus
+[ 12%] Built target visualization_msgs_generate_messages_lisp
+[ 12%] Built target visualization_msgs_generate_messages_nodejs
+[ 12%] Built target visualization_msgs_generate_messages_py
+[ 12%] Built target controller_msgs_generate_messages_cpp
+[ 12%] Built target controller_msgs_generate_messages_eus
+[ 12%] Built target controller_msgs_generate_messages_lisp
+[ 12%] Built target controller_msgs_generate_messages_nodejs
+[ 12%] Built target controller_msgs_generate_messages_py
+[ 25%] [32mBuilding CXX object CMakeFiles/geometric_controller.dir/src/geometric_controller.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/geometric_controller.dir/src/nonlinear_attitude_control.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/geometric_controller.dir/src/nonlinear_geometric_control.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/geometric_controller.dir/src/jerk_tracking_control.cpp.o[0m
+[ 75%] [32m[1mLinking CXX shared library /home/ubuntu/docking_ws/devel/.private/geometric_controller/lib/libgeometric_controller.so[0m
+[ 75%] Built target geometric_controller
+[ 87%] [32mBuilding CXX object CMakeFiles/geometric_controller_node.dir/src/geometric_controller_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable /home/ubuntu/docking_ws/devel/.private/geometric_controller/lib/geometric_controller/geometric_controller_node[0m
+[100%] Built target geometric_controller_node

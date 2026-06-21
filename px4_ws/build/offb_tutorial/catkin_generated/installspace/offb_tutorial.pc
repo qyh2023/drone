@@ -1,0 +1,8 @@
+prefix=/home/ubuntu/px4_ws/install
+
+Name: offb_tutorial
+Description: Description of offb_tutorial
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

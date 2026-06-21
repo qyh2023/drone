@@ -1,0 +1,5 @@
+Symlinking /home/ubuntu/px4_ws/devel/lib/pkgconfig/dynamixel_workbench_controllers.pc
+Symlinking /home/ubuntu/px4_ws/devel/lib/dynamixel_workbench_controllers/dynamixel_workbench_controllers
+Symlinking /home/ubuntu/px4_ws/devel/lib/dynamixel_workbench_controllers/find_dynamixel
+Symlinking /home/ubuntu/px4_ws/devel/share/dynamixel_workbench_controllers/cmake/dynamixel_workbench_controllersConfig.cmake
+Symlinking /home/ubuntu/px4_ws/devel/share/dynamixel_workbench_controllers/cmake/dynamixel_workbench_controllersConfig-version.cmake

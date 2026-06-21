@@ -1,0 +1,2 @@
+mavros_controllers/mavros_controllers
+/home/ubuntu/docking_ws/devel/.private/mavros_controllers/cmake.lock /home/ubuntu/docking_ws/devel/./cmake.lock

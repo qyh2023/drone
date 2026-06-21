@@ -1,0 +1,4 @@
+Linked: (/home/ubuntu/docking_ws/devel/.private/trajectory_publisher/lib/pkgconfig/trajectory_publisher.pc, /home/ubuntu/docking_ws/devel/lib/pkgconfig/trajectory_publisher.pc)
+Linked: (/home/ubuntu/docking_ws/devel/.private/trajectory_publisher/lib/trajectory_publisher/trajectory_publisher, /home/ubuntu/docking_ws/devel/lib/trajectory_publisher/trajectory_publisher)
+Linked: (/home/ubuntu/docking_ws/devel/.private/trajectory_publisher/share/trajectory_publisher/cmake/trajectory_publisherConfig.cmake, /home/ubuntu/docking_ws/devel/share/trajectory_publisher/cmake/trajectory_publisherConfig.cmake)
+Linked: (/home/ubuntu/docking_ws/devel/.private/trajectory_publisher/share/trajectory_publisher/cmake/trajectory_publisherConfig-version.cmake, /home/ubuntu/docking_ws/devel/share/trajectory_publisher/cmake/trajectory_publisherConfig-version.cmake)
